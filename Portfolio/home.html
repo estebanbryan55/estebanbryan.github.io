@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Port Flix - Home</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; }
+        nav { background: #1a1a1a; padding: 20px 0; box-shadow: 0 2px 10px rgba(255, 20, 147, 0.3); }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 40px; }
+        .logo-nav { font-size: 1.8rem; font-weight: 900; }
+        .logo-nav .port { color: #ff1493; }
+        .nav-links { display: flex; gap: 30px; list-style: none; }
+        .nav-links a { color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 25px; transition: all 0.3s; }
+        .nav-links a:hover, .nav-links a.active { background: #ff1493; }
+        .hero { max-width: 1200px; margin: 60px auto; padding: 40px; text-align: center; }
+        .profile-image { width: 200px; height: 200px; border-radius: 50%; border: 5px solid #ff1493; margin-bottom: 30px; object-fit: cover; box-shadow: 0 10px 30px rgba(255, 20, 147, 0.5); }
+        h1 { font-size: 3rem; color: #ff1493; margin-bottom: 15px; }
+        .tagline { font-size: 1.3rem; color: #ff69b4; font-style: italic; margin-bottom: 40px; }
+        .stats { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
+        .stat-card { background: #1a1a1a; border: 2px solid #ff1493; border-radius: 15px; padding: 25px 35px; min-width: 150px; }
+        .stat-number { font-size: 2.5rem; font-weight: 900; color: #ff1493; }
+        .stat-label { font-size: 0.9rem; text-transform: uppercase; }
+        footer { background: #1a1a1a; padding: 20px; text-align: center; margin-top: 230px; border-top: 2px solid #ff1493; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo-nav"><span class="port">PORT</span><span class="flix">FLIX</span></div>
+            <ul class="nav-links">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="Achievements.html">Achievements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <img src="litrato/pic1.jpg" alt="Profile Photo" class="profile-image">
+        <h1>Bryan Esteban</h1>
+        <p class="tagline">Student | Gamer | Programmer</p>
+    </section>
+    <section class="stats">
+        <div class="stat-card"><div class="stat-number">6</div><div class="stat-label">Achievements</div></div>
+        <div class="stat-card"><div class="stat-number">5</div><div class="stat-label">Interests</div></div>
+        <div class="stat-card"><div class="stat-number">College</div><div class="stat-label">Year Level</div></div>
+    </section>
+    <footer><p>&copy; 2026 Port Flix Portfolio | Educational Project</p></footer>
+</body>
+</html>
